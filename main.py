@@ -7,8 +7,8 @@ Writes one bold, specific, checkable prediction for crypto and AI in
 import os
 
 ENTRY = (
-    "By June 2027, AI agents will place 10,000 memecoin trades per second, "
-    "and the best human trader alive will look like a dial-up modem."
+    "By June 2027, AI agents will place 10,000 memecoin trades per second "
+    "on-chain, and the best human trader alive will look like a dial-up modem."
 )
 
 
